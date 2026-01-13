@@ -1,0 +1,14 @@
+/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/bin/Debug/net10.0/HelloWorldCSharp
+/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/bin/Debug/net10.0/HelloWorldCSharp.deps.json
+/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/bin/Debug/net10.0/HelloWorldCSharp.runtimeconfig.json
+/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/bin/Debug/net10.0/HelloWorldCSharp.dll
+/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/bin/Debug/net10.0/HelloWorldCSharp.pdb
+/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/obj/Debug/net10.0/HelloWorldCSharp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/obj/Debug/net10.0/HelloWorldCSharp.AssemblyInfoInputs.cache
+/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/obj/Debug/net10.0/HelloWorldCSharp.AssemblyInfo.cs
+/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/obj/Debug/net10.0/HelloWorldCSharp.csproj.CoreCompileInputs.cache
+/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/obj/Debug/net10.0/HelloWorldCSharp.dll
+/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/obj/Debug/net10.0/refint/HelloWorldCSharp.dll
+/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/obj/Debug/net10.0/HelloWorldCSharp.pdb
+/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/obj/Debug/net10.0/HelloWorldCSharp.genruntimeconfig.cache
+/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/obj/Debug/net10.0/ref/HelloWorldCSharp.dll
