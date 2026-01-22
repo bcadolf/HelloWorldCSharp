@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/HelloWorldCSharp.csproj",
+      "projectUniqueName": "/Users/brandonadolf/Programming/cse310/HelloWorldCSharp/HelloWorldCSharp.csproj",
       "projectName": "HelloWorldCSharp",
-      "projectPath": "/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/HelloWorldCSharp.csproj",
+      "projectPath": "/Users/brandonadolf/Programming/cse310/HelloWorldCSharp/HelloWorldCSharp.csproj",
       "packagesPath": "/Users/brandonadolf/.nuget/packages/",
-      "outputPath": "/Users/brandonadolf/Programming/cse 310/HelloWorldCSharp/obj/",
+      "outputPath": "/Users/brandonadolf/Programming/cse310/HelloWorldCSharp/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/brandonadolf/.nuget/NuGet/NuGet.Config"
